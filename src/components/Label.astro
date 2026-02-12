@@ -1,0 +1,11 @@
+---
+interface Props {
+  for?: string;
+}
+
+const { for: htmlFor} = Astro.props;
+---
+
+<label for={htmlFor} class="block text-[16px] font-normal text-grey-900 after:content-['*'] after:ml-1 after:text-grey-900 after:text-[18px]">
+  <slot />
+</label>
